@@ -1,0 +1,15 @@
+{
+    "criteria":{
+        "1": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:emerald"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "code:eat_emerald"
+    }
+}
